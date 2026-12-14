@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "cached_on": "2026-10-24",
+  "cached_on": "2026-12-14",
   "cache_kind": "editorial_summaries_not_full_standard",
   "refresh_policy": "Explicit user refresh only. Recheck upstream sources and hashes, update affected summaries, validate the skill, then update this record. Do not overwrite user customizations silently.",
   "sepia": {
-    "version": "0.2.0",
+    "version": "0.14.0",
+    "baseline_derived_from": "0.2.0",
     "sha256": {
       "SKILL.md": "d6486479152c58e96a751b6ebed8ace5c46e1ca476d3035080df1993cc46a121",
       "references/professional-pass.md": "dc4f6708a1b5f40477bf4845c336ffa12dbfa4e1e20a2b6e036fae5fe3645b2c",
       "references/style-pass.md": "7d65d89c62f306153316114c29544aa119bc3c5656cc965c5680a4829633b8e6"
     },
-    "coverage": "Compact professional baseline derived from Sepia 0.2.0; original skill not bundled. Hashes identify sources, not installed dependencies.",
-    "upstream": "https://github.com/cursor/plugins/tree/main/pstack"
+    "coverage": "Compact professional baseline updated with v0.14.0 highlights (untrusted-data boundary, zh-TW conciseness/punctuation, refactor deletion/reversion tests, recreate commitment fidelity); full upstream Nanako0129/sepia v0.14.0 is optional and loaded on demand only for long-form prose, zh-TW columns/journalism, fiction, or persona writing.",
+    "upstream": "https://github.com/Nanako0129/sepia"
   },
   "ste": {
     "edition": "Issue 9, January 2025",
