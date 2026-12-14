@@ -25,3 +25,12 @@
 - infra/terraform/ 只有參考文件，未執行 Terraform、AWS 或部署，也未在主機安裝工具。
 
 本輪明訂本機允許 Docker、AWS CLI、Git，其他開發工具由容器提供。輔助文件不接管其他專案，0.0.0 與 latest 不移動或重建。
+
+## Sepia v0.14.0 摘要與跨代理全域規則驗證
+
+日期：2026-12-14。本輪從既有 `main`（`e52e4fa`）初始化 `develop`，再從 `develop` 建立 `feat/update-sepia-ste-and-agent-rules`，尚未合併至 `develop`、`main` 或 `master`。
+
+- 鎖定版 Gitleaks Docker 掃描通過（無洩漏，不代表完整安全稽核）。
+- Docker 容器內執行 `python -B -m tools.validate_repository` 通過結構與契約檢查及全部 15 個單元測試（Windows 簽出後確認 `scripts/*.sh` 維持 LF）。
+- 驗證結束後隨即移除暫存驗證映像與拉取的基礎映像，並清除暫存工作目錄，未留存背景容器。
+- 尚未在 Codex 與 Claude Code 環境實地跑過 `docs/agent-setup.md` 的安裝流程；GitHub Actions 維持停用，`0.0.0` 與 `latest` 未移動或重建。
